@@ -1,0 +1,20 @@
+body{
+    background-image:url(dark-background-abstract-background-network-3d-background-3840x2160-8324.png) ;
+    background-size: cover;
+    background-color:rgb(255, 255, 255) ;
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    text-align: center;
+}
+img{
+    width: 100%;
+    border: solid, 10px rgb(50, 48, 48);
+    border-radius: 15%;
+    padding: 10px;
+}
+.jatekok{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+@media screen (max width:600px);
